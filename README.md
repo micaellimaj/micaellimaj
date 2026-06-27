@@ -1,4 +1,4 @@
-<img src="imgs/capa_linkedin_cat.png" width="100%" />
+<img src="imgs/capagit.png" width="100%" />
 </div>
 
 <div align="center" style="line-height: 0;">
