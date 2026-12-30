@@ -1,4 +1,4 @@
-<img src="imgs/capagit.png" width="100%" />
+<img src="gifs/eugithub.gif" width="100%" />
 </div>
 
 <div align="center" style="line-height: 0;">
