@@ -1,4 +1,7 @@
-<img src="gifs/github.gif" width="80%" style="display: block; margin: 0 auto; padding: 0;"/>
+<p align="center">
+  <img src="./gifs/github.gif" width="80%" />
+</p>
+
 
 </div>
 
