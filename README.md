@@ -1,4 +1,4 @@
-<img src="gifs/eugithub.gif" width="100%" />
+<img src="gifs/eugithub.gif" width="70%" />
 </div>
 
 <div align="center" style="line-height: 0;">
