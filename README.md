@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./gifs/github.gif" width="80%" />
+  <img src="gifs/github.gif" width="80%" />
 </p>
 
 
